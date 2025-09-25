@@ -1,0 +1,997 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'font';
+    src: url('fonts/Morabba-Medium.otf');
+}
+
+body,
+html {
+    direction: rtl;
+    font-family: 'font';
+    font-size: 13px;
+    background-color: #14171c;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/*------------------------------------------------------*/
+/*-----------menu---------------------------------------*/
+.fixtop {
+    position: fixed;
+    top: 0;
+    right: 0;
+    background-color: #222;
+    z-index: 100;
+}
+
+.navbar-toggler {
+    padding: 0.25rem 0.75rem;
+    font-size: 1.25rem;
+    line-height: 1;
+    background-color: #fff;
+    border: 1px solid transparent;
+    border-radius: 0.25rem;
+    transition: box-shadow 0.15s ease-in-out;
+}
+
+
+.main-menu {
+    height: 70px;
+    position: relative;
+    z-index: 20;
+}
+
+.main-menu .logo-pic img {
+    padding: 25px 0;
+    text-align: right;
+    object-fit: contain;
+}
+
+.main-menu .menu-item ul li {
+    display: inline-block;
+    margin-left: 25px;
+    position: relative;
+}
+
+.main-menu .menu-item>ul>li>a {
+    display: inline-block;
+    padding: 25px 0;
+    font-size: 15px;
+    color: #fff;
+}
+
+.main-menu .menu-item ul>li>ul {
+    position: absolute;
+    width: 200px;
+    right: 0;
+    top: 60px;
+    background-color: #000;
+    border-radius: 4px;
+    padding: 13px;
+    z-index: 2;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.main-menu .menu-item ul>li:hover>ul {
+    opacity: 1;
+    visibility: visible;
+    transition: all 0.3s ease;
+}
+
+.main-menu .menu-item ul li ul li {
+    display: block;
+    margin: 3px;
+}
+
+.main-menu .menu-item ul li ul li a {
+    display: block;
+    padding: 12px 8px;
+    color: #ddd;
+    transition: all 0.3s ease;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.main-menu .menu-item ul li ul li a:hover {
+    padding-right: 13px;
+    transition: all 0.3s ease;
+}
+
+.main-menu .menu-item ul>li>ul>li>ul {
+    right: 100%;
+    top: 0;
+}
+
+.main-menu .menu-item ul li ul li i {
+    position: relative;
+    right: 90%;
+    top: -25px;
+}
+
+.main-menu .icon-list {
+    padding: 20px 0;
+    position: absolute;
+    left: 120px;
+}
+
+.main-menu .icon-list ul li {
+    display: inline-block;
+}
+
+.main-menu .icon-list ul li a i {
+    font-size: 19px;
+}
+
+/*--------------------------------------------------*/
+/*--------------------------------------*/
+
+.main-form {
+    width: 100%;
+
+}
+
+.main-form form {
+    display: flex;
+    width: 100%;
+    position: relative;
+    color: #fff;
+}
+
+.main-form form input {
+    width: 100%;
+    border: 0;
+    background-color: #fff;
+    height: 60px;
+    outline: 0;
+    border-radius: 6px;
+    font-size: 13px;
+    padding-right: 10px;
+    overflow: hidden;
+}
+
+.main-form form button.btn-1 {
+    border: 0;
+    outline: 0;
+    position: absolute;
+    left: 60px;
+    top: 2px;
+    height: 56px;
+    padding: 6px;
+    border-radius: 3px;
+
+}
+
+.main-form form button.btn-1 a {
+    color: #fff;
+}
+
+.main-form form button.btn-2 {
+    font-size: 17px;
+    height: 60px;
+    border-radius: 6px;
+
+
+}
+
+/*--------------------------------------------------*/
+.center-title h1 span {
+    color: #E8B98A;
+    background: linear-gradient(45deg, #E8B98A, #C6E296, #7DD591, #D8CC90, #99DA93);
+    background-size: auto;
+    background-clip: border-box;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 200% 100%;
+    animation: animated-text 10s ease infinite;
+    font-size: 65px;
+    font-weight: 700;
+}
+
+/*--------------------------------------------------*/
+.page-introduction .intro-title p {
+    font-size: 16px;
+    color: #cdcccc;
+}
+
+.intro-title p.intro-text{
+    font-size: 16px;
+}
+
+.intro-title p.p-req{
+    font-size: 16px;
+}
+
+.switch {
+    position: absolute;
+    right: 47%;
+
+}
+
+.switch input {
+    width: 0;
+    height: 0;
+    display: none;
+}
+
+.switch label {
+    display: inline-block;
+    background-color: #268050;
+    width: 65px;
+    height: 28px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.switch label::before {
+    content: "";
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    background-color: #171717;
+    border-radius: 50%;
+    left: 6px;
+    top: 2px;
+    transition: all ease 0.3s;
+}
+
+.switch input[type="checkbox"]:checked+label:before {
+    left: 40px;
+    transition: all ease 0.3s;
+}
+
+.switch input[type="checkbox"]:checked+label {
+    background-color: #fff;
+}
+
+/*--------------------------------------------------*/
+
+.box-right p.text-box-right {
+    font-size: 55px;
+}
+
+.barchasb-mahbub ul {
+    width: 100%;
+}
+
+.barchasb-mahbub ul li {
+    display: inline-block;
+    margin: 4px;
+}
+
+.barchasb-mahbub ul li a#first-list {
+    background-color: #333;
+    color: #ddd;
+}
+
+.barchasb-mahbub ul li a {
+    display: inline-block;
+    padding: 8px 10px;
+    color: #fff;
+    background-color: #515151;
+    border-radius: 5px;
+    transition: all ease 0.3s;
+}
+
+.barchasb-mahbub ul li a:hover {
+    transition: all ease 0.3s;
+    background-color: #268050;
+}
+
+/*--------------slider-item--------------------------------------------------------------*/
+.brands-slider img {
+    height: 410px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.brands-slider img.image-2,
+img.image-3,
+img.image-4 {
+    height: 380px;
+}
+
+/*---------------------------------------------------------------------------------------*/
+
+
+.box-left p{
+    text-align: justify;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/*---------------------------------------------------------------------------------------*/
+.icon-box {
+    border-right: 1px solid #655d5d63;
+}
+
+.icon-box i.main-icon {
+    font-size: 100px;
+    color: #d2d2d2a7;
+    transition: all ease 0.3s;
+}
+
+.icon-box i.main-icon:hover {
+    transition: all ease 0.3s;
+    color: #fff;
+}
+
+.icon-box p,
+span {
+    font-size: 15px;
+}
+
+.bottom-icon {
+    text-align: right;
+}
+
+.bottom-icon a {
+    position: relative;
+}
+
+.bottom-icon a i {
+    position: relative;
+    font-size: 20px;
+    z-index: 1;
+    transition: all ease 0.1s;
+}
+
+.bottom-icon a i:hover::before {
+    content: "ادامه مطلب";
+    position: absolute;
+    top: 0;
+    right: 0;
+    color: #fff;
+    font-size: 14px;
+    width: 30px;
+    transition: all ease 0.1s;
+    font-family: 'font';
+}
+
+.navs-itemes .nav-pills .nav-link.active,
+.navs-itemes .nav-pills .show>.nav-link {
+    color: #fff;
+    background-color: transparent;
+
+}
+
+.navs-itemes ul li {
+    padding: 0 10px;
+}
+
+.navs-itemes ul li.f-btn {
+    position: relative;
+}
+
+.navs-itemes ul li.f-btn::before {
+    content: "";
+    position: absolute;
+    width: 85px;
+    height: 2px;
+    background-color: #268050;
+    bottom: 0;
+    right: 21px;
+
+}
+
+.nav-link {
+    color: #a09f9f;
+}
+
+.navs-itemes ul li button.other-btn-1 {
+    position: relative;
+
+}
+
+.navs-itemes ul li button.other-btn-1::before {
+
+    position: absolute;
+    height: 0;
+    width: 0;
+    background-color: #fff;
+    bottom: 0;
+    right: 10px;
+    transition: all ease 0.5s;
+}
+
+.navs-itemes ul li button.other-btn-1:hover::before {
+    content: "";
+    height: 2px;
+    width: 60px;
+    transition: all ease 0.9s;
+}
+
+.navs-itemes ul li button.other-btn-2 {
+    position: relative;
+
+}
+
+.navs-itemes ul li button.other-btn-2::before {
+
+    position: absolute;
+    height: 0;
+    width: 0;
+    background-color: #fff;
+    bottom: 0;
+    right: 10px;
+    transition: all ease 0.5s;
+}
+
+.navs-itemes ul li button.other-btn-2:hover::before {
+    content: "";
+    height: 2px;
+    width: 38px;
+    transition: all ease 0.9s;
+
+}
+
+/*-----------------------------------------------------------------------------*/
+.header-slider-txt span{
+    font-size: 50px
+}
+/*-----------------------------------------------------------------------------*/
+.image-box-right-1 {
+    position: relative;
+}
+
+.image-box-right-1 img {
+    height: 360px;
+    object-fit: cover;
+}
+
+.image-box-right-2 {
+    position: relative;
+}
+
+.image-box-right-2 img {
+    height: 420px;
+    object-fit: cover;
+}
+
+.image-box-center-1 {
+    position: relative;
+}
+
+.image-box-center-1 img {
+    display: table;
+    object-fit: cover;
+}
+
+.image-box-center-2 {
+    position: relative;
+}
+
+.image-box-center-2 img {
+    height: 420px;
+    object-fit: cover;
+}
+
+.image-box-left-1 {
+    position: relative;
+}
+
+.image-box-left-1 img {
+    position: relative;
+    object-fit: cover;
+    height: 360px;
+}
+
+.image-box-left-2 {
+    position: relative;
+}
+
+.image-box-left-2 img {
+    object-fit: cover;
+    height: 420px;
+}
+
+/*---------------------------------------------------------------------------------------*/
+
+
+.box-slider-text p {
+    overflow: hidden;
+    display: block;
+    font-size: 20px;
+    line-height: 2;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.box-slider-text .slider-picture {
+    position: relative;
+
+}
+
+.box-slider-text .slider-picture img#img-1 {
+    display: inline-block;
+    border-radius: 50%;
+    width: 84px;
+    height: 84px;
+    margin: 0 8px;
+}
+
+.box-slider-text .slider-picture img#img-2,
+#img-3 {
+    display: inline-block;
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    margin: 0 8px;
+}
+
+.box-slider-text .slider-picture img#img-slider-1,
+#img-slider-3 {
+    display: inline-block;
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    margin: 0 8px;
+}
+
+.box-slider-text .slider-picture img#img-slider-2 {
+    display: inline-block;
+    border-radius: 50%;
+    width: 84px;
+    height: 84px;
+    margin: 0 8px;
+}
+
+.box-slider-text .slider-picture img#img-page-1,
+#img-page-2 {
+    display: inline-block;
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    margin: 0 8px;
+}
+
+.box-slider-text .slider-picture img#img-page-3 {
+    display: inline-block;
+    border-radius: 50%;
+    width: 84px;
+    height: 84px;
+    margin: 0 8px;
+}
+
+/*---------------------------------------------------------------------------------------*/
+
+.paltform-box .fisrt-paltform-bx {
+    position: relative;
+}
+
+.paltform-box .fisrt-paltform-bx img {
+
+    height: 500px;
+    object-fit: cover;
+}
+
+.paltform-box .fisrt-paltform-bx::after {
+    content: "ساخت تصاویر بر اساس متن و تولید تصاویر جدید";
+    position: absolute;
+    width: 300px;
+    height: 200px;
+    background-color: #000;
+    bottom: 0;
+    right: 0;
+    z-index: 20;
+    padding: 70px 40px;
+    font-size: 18px;
+    text-align: center;
+    color: #fff;
+}
+
+.h-title-platform h3 {
+    font-size: 58px;
+
+}
+
+.left-platform-bx .text-platform p {
+    font-size: 15px;
+    line-height: 1.8;
+
+}
+
+/*---------------------------------------------------------------------------------------*/
+
+.video-bg img {
+    transition-duration: 10s;
+    transition-property: transform;
+    transition-timing-function: linear;
+}
+
+/*---------------------------------------------------------------------------------------*/
+.plan-p p {
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.plan-bx h1 {
+    font-size: 58px;
+}
+
+.plan-bx ul li {
+    color: #fff;
+    display: block;
+    margin: 12px 0;
+    font-size: 14px;
+    position: relative;
+}
+
+.plan-bx ul li i {
+    margin-left: 7px;
+    font-size: 16px;
+
+}
+
+.brands-slider .brand-item .brnd-span p.p-date {
+    position: relative;
+}
+
+.brands-slider .brand-item .brnd-span p.p-date::before {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background-color: #eee;
+    border-radius: 50%;
+    top: 10px;
+    right: -10px;
+
+}
+
+/*--------------------------------------------------------------------------*/
+footer {
+    background-color: #06080A;
+    padding-top: 90px;
+}
+
+footer .right-side-ft h1 {
+    overflow: hidden;
+    font-size: 40px;
+}
+
+footer .list-item-ft ul li {
+    margin: 8px 0;
+}
+
+footer .social-icon-bx ul li {
+    position: relative;
+}
+
+footer .social-icon-bx ul li i {
+    margin: 20px 0 20px 8px;
+    border: 1px solid #bababa39;
+    padding: 10px;
+    border-radius: 10px;
+    width: 40px;
+    height: 40px;
+    padding-right: 12px;
+    font-size: 14px;
+}
+
+/*footer .second-left-item p {
+    position: relative;
+    font-size: 15px;
+}
+
+footer .second-left-item p::before {
+    position: absolute;
+    content: "";
+    width: 120px;
+    height: 1px;
+    background-color: #ddd;
+    bottom: 0;
+    right: 85px;
+
+}
+*/
+
+footer .second-left-item a {
+    font-size: 15px;
+}
+
+.final-part ul li a {
+    color: #bbbbbb;
+    font-size: 15px;
+}
+
+.final-part ul li.ft-list a {
+    color: #fff;
+    position: relative;
+}
+
+.final-part ul li.ft-list a::before {
+    position: absolute;
+    content: "";
+    width: 40px;
+    height: 2px;
+    background-color: #fff;
+    bottom: 0;
+    right: 11px;
+}
+
+ul.left-footer li a {
+    color: #bbbbbb;
+    font-size: 15px;
+    position: relative;
+    right: 50%;
+}
+
+.final-part {
+    background-color: #06080A;
+}
+
+/*-------------------------------------------------------------------------------*/
+
+span.gotop {
+    display: inline-block;
+    left: 0;
+    width: 50px;
+    height: 50px;
+    background-color: #268050;
+    color: #fff;
+    border-radius: 5px;
+    text-align: center;
+    padding-top: 15px;
+    margin-left: 15px;
+    position: fixed;
+    bottom: 20px;
+    display: none;
+    z-index: 200;
+}
+
+/*------------------------------------------------------------------------------*/
+/*respansive*/
+
+.show-menu-resp-btn {
+    position: relative;
+
+}
+
+.show-menu-resp-btn i {
+    position: absolute;
+    top: 10px;
+    right: 120px;
+    font-size: 40px;
+    cursor: pointer;
+    height: 48px;
+    width: 48px;
+    text-align: center;
+    z-index: 20;
+}
+
+.responsive-menu-container {
+    width: 80%;
+    height: 100vh;
+    background-color: #000000;
+    position: fixed;
+    top: 0;
+    right: 110%;
+    z-index: 100;
+    padding: 40px;
+    overflow-y: scroll;
+    font-size: 14px;
+    transition: all 0.5s ease;
+}
+
+.responsive-menu-container-show {
+    right: 0 !important;
+    transition: all 0.5s ease;
+}
+
+.hide-responsive-menu {
+    position: absolute;
+    top: 12px;
+    left: 15px;
+    font-size: 30px;
+    cursor: pointer;
+    color: #eee;
+}
+
+.responsive-menu-container ul {
+    margin: 0;
+    padding: 0;
+}
+
+.responsive-menu-container ul li {
+    width: 100%;
+    position: relative;
+}
+
+.responsive-menu-container ul li span.sp-icon {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    line-height: 45px;
+    top: 0;
+    left: 0;
+    z-index: 5;
+}
+
+.responsive-menu-container ul li a {
+    display: block;
+    padding: 8px 0;
+    color: #eee;
+}
+
+.responsive-menu-container>ul>li {
+    border-bottom: 1px solid #cecbcb2c;
+}
+
+.responsive-menu-container ul>li>ul {
+    padding-right: 25px;
+}
+
+.responsive-menu-container ul>li>ul {
+    background-color: #222222a7;
+}
+
+.responsive-menu-container ul>li>ul>li>ul {
+    background-color: #302f2f;
+}
+
+.responsive-menu-container ul>li>ul>li>ul>li>ul {
+    background-color: #4c4b4bcf;
+}
+
+.responsive-menu-container ul>li>ul>li>a {
+    color: #f4f4f4;
+    border-bottom: 1px dotted #897d7d29;
+}
+
+.responsive-menu-container ul>li>ul>li:last-child>a {
+    border-bottom: 0;
+}
+
+.responsive-menu-container ul li:last-child {
+    border-bottom: 0;
+}
+
+.overflow-hidden-body {
+    overflow: hidden;
+}
+
+@media only screen and (max-width:767px) {
+    .menu-item {
+        display: none;
+    }
+
+    .main-menu .icon-list {
+        left: 120px;
+        top: 4px;
+    }
+
+}
+
+@media only screen and (max-width:575px) {
+    .main-menu .icon-list {
+        left: 18px;
+        top: 4px;
+    }
+
+}
+
+@media only screen and (min-width:768px) {
+    .show-menu-resp-btn {
+        display: none;
+    }
+}
+
+
+@media only screen and (max-width:767px) {
+    .center-title h1 span {
+        font-size: 35px;
+    }
+
+    .intro-title p.intro-text {
+        font-size: 14px;
+    }
+
+    .intro-title p.intro-text {
+        font-size: 14px;
+    }
+
+    .intro-title p.p-req{
+        font-size: 14px;
+    }
+
+    .main-form form input {
+        font-size: 11px;
+    }
+
+    .main-form form button.btn-1 a {
+        font-size: 11px;
+    }
+
+    .barchasb-mahbub ul li a {
+      font-size: 12px;
+    }
+
+    .box-right p.text-box-right {
+        font-size: 30px;
+        margin-bottom: 48px;
+    }
+
+    .slider-text .box-slider-text p {
+        font-size: 15px;
+    }
+
+    .box-left p{
+        font-size: 14px;
+    }
+
+    .left-platform-bx {
+        margin-top: 30px;
+    }
+
+    .left-platform-bx .h-title-platform h3 {
+        font-size: 30px;
+    }
+
+    .plan-bx h1 {
+        font-size: 30px;
+    }
+
+    .plan-bx ul li {
+        font-size: 12px;
+    }
+
+    .header-slider-txt span{
+        font-size: 30px
+    }
+
+    .brands-slider .brand-item .brnd-span h2{
+        font-size: 17px;
+    }
+
+    .final-part {
+        border-top: 1px solid #86868646;
+    }
+
+    .final-part ul li a {
+        color: #bbbbbb;
+        font-size: 13px;
+    }
+
+    ul.left-footer li a {
+        font-size: 13px;
+        position: relative;
+        right: 0; 
+    }
+
+    footer .right-side-ft h1{
+        font-size: 28px;
+    }
+/*-----nav items--------*/
+    .image-box-right-1,
+    .image-box-center-1 {
+        margin-bottom: 20px;
+    }
+
+    .image-box-right-1 img,
+    .image-box-center-1 img,
+    .image-box-left-1 img,
+    .image-box-right-2 img,
+    .image-box-center-2 img,
+    .image-box-left-2 img {
+        height: 360px;
+    }
+
+}
